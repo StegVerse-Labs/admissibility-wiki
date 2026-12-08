@@ -281,6 +281,23 @@ For non-obvious StegVerse ecosystem entries, `in progress` may be used as a temp
 **Current wiki state:** mirrored  
 **Non-claim:** Validation-factory existence does not mean a given formalism has passed validation.
 
+### Derivation Resolution
+
+
+**Definition:** A formalism for deriving the standing of a receipt chain at a resolution set by the purpose of the act requiring it: HEAD (chain heads and anchored pins), SEGMENT (derivation over segment closes, standing at span granularity), or RECEIPT (full replay). The purpose sets the floor; descent into a mismatching span is lazy and follows the failure geography; every verdict carries its resolution in its bounds; and every instantiation contains its own Demo Library, the facts of state it stands on.
+
+
+**Source reference:** Understanding of Record GEN 04, Section 14 (StegVerse ecosystem record, landed 2026-12-06)  
+
+**Source visibility:** public  
+
+**Formalism page:** [Derivation Resolution](./derivation-resolution.md)  
+
+**Current wiki state:** mirrored  
+
+**Non-claim:** A verdict at HEAD or SEGMENT resolution does not establish receipt-level facts, and this listing sets no price; prices derive from span and resolution under the source record.
+
+
 ## Formalism Record States
 
 | State | Meaning |
